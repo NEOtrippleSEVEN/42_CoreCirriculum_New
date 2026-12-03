@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flake8 Module00 Module01 Module02\\\\\\(repo\\\\\\) Module03 Module04 --count --statistics)",
+      "Bash(flake8 Module00 Module01 Module02\\\\\\(repo\\\\\\) Module03 Module04 --count)",
+      "Bash(flake8 Module00 Module01 Module02\\\\\\(repo\\\\\\) Module03 Module04 --exclude=.venv --count --statistics)",
+      "Bash(flake8 Module00 Module01 Module02\\\\\\(repo\\\\\\) Module03 Module04 --exclude=.venv)",
+      "Bash(awk -F: '{print $1 \":\" $2}')",
+      "Bash(awk -F: '$2 > 11 {print}')",
+      "Bash(awk -F: '$2 <= 11 {print $1}')",
+      "Bash(flake8 Module00 Module01 Module02\\\\\\(repo\\\\\\) Module03 Module04)"
+    ]
+  }
+}

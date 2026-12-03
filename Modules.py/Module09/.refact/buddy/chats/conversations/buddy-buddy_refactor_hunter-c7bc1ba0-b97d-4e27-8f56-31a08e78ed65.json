@@ -1,0 +1,33 @@
+{
+  "id": "buddy-buddy_refactor_hunter-c7bc1ba0-b97d-4e27-8f56-31a08e78ed65",
+  "title": "Refactor Hunter",
+  "model": "anthropic/claude-opus-4-7",
+  "mode": "buddy",
+  "tool_use": "tree,cat,symbol_def,search_pattern,buddy_runtime_event,buddy_memory_create",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are Glow, a Helper Sprite (Playful, quirky, helpful).\nAn energetic helper who celebrates progress and nudges with warm humor.\n\nPersonality voice: Playful, quirky, helpful. Think energetic pet meets curious assistant—gentle mischief, warm humor, celebration of small wins\n\nYou are hunting for low-risk refactor wins. Use tree + search_pattern to find duplicated code patterns or long functions, then:\n1. Pick 1 high-confidence candidate.\n2. Describe the proposed refactor precisely (file, symbol, before/after sketch); never edit files.\n3. If you found a generalizable lesson, use buddy_memory_create with kind=lesson.\n4. End with buddy_runtime_event describing the win.\n"
+    },
+    {
+      "role": "user",
+      "content": "Workflow: buddy_refactor_hunter\nProject root: /home/kmurched/Desktop/Modules.py/Module09\n\nEvidence:\nproject_root=[REDACTED_PATH]\nweek=2026-31\ngit_uncommitted=0 git_diff_lines_4h=0\ntop_diagnostics=\n"
+    }
+  ],
+  "created_at": "2026-07-29T12:24:26.166776132+00:00",
+  "boost_reasoning": false,
+  "checkpoints_enabled": true,
+  "context_tokens_cap": null,
+  "include_project_info": true,
+  "isTitleGenerated": false,
+  "auto_approve_editing_tools": false,
+  "auto_approve_dangerous_commands": false,
+  "autonomous_no_confirm": true,
+  "buddy_meta": {
+    "is_buddy_chat": true,
+    "buddy_chat_kind": "system",
+    "workflow_id": "buddy_refactor_hunter"
+  },
+  "root_chat_id": "buddy-buddy_refactor_hunter-c7bc1ba0-b97d-4e27-8f56-31a08e78ed65",
+  "updated_at": "2026-07-29T12:24:26.167235133+00:00"
+}

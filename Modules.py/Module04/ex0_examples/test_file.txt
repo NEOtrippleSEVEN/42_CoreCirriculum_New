@@ -1,0 +1,4 @@
+Goodbye old data!
+ This is the new Text!
+
+This line must be appended at the end fo the file.
