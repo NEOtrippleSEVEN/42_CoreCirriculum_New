@@ -1,0 +1,13 @@
+# Example configuration demonstrating a "perfect" maze (exactly one path
+# between the entry and the exit, no loops at all) generated with
+# randomized Prim's algorithm instead of the default recursive backtracker.
+
+WIDTH=25
+HEIGHT=19
+ENTRY=0,0
+EXIT=24,18
+OUTPUT_FILE=maze_perfect.txt
+PERFECT=True
+
+SEED=1234
+ALGORITHM=prim

@@ -1,0 +1,22 @@
+# Default configuration for A-Maze-ing.
+# One KEY=VALUE pair per line. Lines starting with '#' are comments.
+
+# --- Mandatory keys ---
+WIDTH=20
+HEIGHT=15
+ENTRY=0,0
+EXIT=19,14
+OUTPUT_FILE=maze.txt
+
+# PERFECT=True   -> exactly one path between entry and exit, no loops.
+# PERFECT=False  -> fully connected, loopy "Pac-Man" board (this default).
+PERFECT=False
+
+# --- Optional keys ---
+# A fixed seed makes the maze 100% reproducible; remove it for a random
+# maze every run (the seed actually used is always printed on exit).
+SEED=42
+
+# "backtracker" (recursive backtracker, default) or "prim" (randomized
+# Prim's algorithm).
+ALGORITHM=backtracker

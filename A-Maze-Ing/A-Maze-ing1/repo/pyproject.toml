@@ -1,0 +1,47 @@
+# Build configuration for the reusable "mazegen" package (chapter VI of
+# the subject). Run `python -m build` from the repository root (see the
+# Makefile's `package` target) to produce mazegen-1.0.0-py3-none-any.whl
+# and mazegen-1.0.0.tar.gz in dist/.
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mazegen"
+version = "1.0.0"
+description = "A reusable, seed-reproducible 2D grid maze generator (perfect mazes and Pac-Man-style looped boards), built for the 42 'A-Maze-ing' project."
+readme = "mazegen/README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE.md" }
+authors = [{ name = "TODO: replace with your 42 login(s)" }]
+keywords = ["maze", "generator", "pacman", "procedural-generation", "42"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Games/Entertainment",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://github.com/REPLACE_ME/a-maze-ing"
+
+# Only ship the reusable "mazegen" package itself - not the project's own
+# a_maze_ing.py, ascii_display.py, config_parser.py, output_writer.py or
+# tests/, which are specific to this project rather than reusable.
+[tool.setuptools.packages.find]
+include = ["mazegen*"]
+
+[tool.setuptools.package-data]
+mazegen = ["README.md"]
+
+# Shared mypy configuration for the whole repository (not just mazegen).
+# Kept here so `mypy .` (see the Makefile) automatically excludes
+# virtual environments and build artefacts without needing extra flags.
+[tool.mypy]
+python_version = "3.10"
+exclude = '(^|/)(\.venv|build|dist|[^/]*\.egg-info)(/|$)'
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

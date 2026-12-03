@@ -1,0 +1,7 @@
+# The maze generator itself only uses the Python standard library.
+# These are development tools needed to run/lint/test/package the project
+# (installed into the project's virtual environment by `make install`).
+flake8>=7.0
+mypy>=1.10
+pytest>=8.0
+build>=1.2
